@@ -1,11 +1,11 @@
 import { reactive } from 'vue'
 
 const VideoService = reactive({
-  intro: 'https://lxmbucket.nyc3.cdn.digitaloceanspaces.com/intro.mp4',
-  checkup: 'https://lxmbucket.nyc3.cdn.digitaloceanspaces.com/checkup.mp4',
-  meeting: 'https://lxmbucket.nyc3.cdn.digitaloceanspaces.com/meeting.mp4',
-  checkupPoster: 'https://lxmbucket.nyc3.cdn.digitaloceanspaces.com/checkup-poster.png',
-  meetingPoster: 'https://lxmbucket.nyc3.cdn.digitaloceanspaces.com/meeting-poster.png',
+  intro: '/media/intro.mp4',
+  checkup: '/media/checkup.mp4',
+  meeting: '/media/meeting.mp4',
+  checkupPoster: 'checkup-poster.png', // 'https://lxmbucket.nyc3.cdn.digitaloceanspaces.com/checkup-poster.png',
+  meetingPoster: 'meeting-poster.png', // 'https://lxmbucket.nyc3.cdn.digitaloceanspaces.com/meeting-poster.png',
   loaded: false,
   boot() {
     console.log('VideoService@boot')

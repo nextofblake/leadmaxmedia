@@ -259,7 +259,7 @@ export default {
 
         case this.headingHomepage:
           this.profileService.flipImage().then(() => {
-            this.showVideoPreview = true
+            this.showVideoPreview = true && !this.devService.enabled
           })
           break
         case this.headingIntroReel:

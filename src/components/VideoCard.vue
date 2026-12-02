@@ -12,6 +12,7 @@
     <div class="card-head">
       <video 
         ref="video"
+        crossorigin="anonymous"
         :controls="false"
         :disablepictureinpicture="true"
         :playsinline="true"

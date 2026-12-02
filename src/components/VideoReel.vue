@@ -10,6 +10,7 @@
       <!-- Reel -->
       <video 
         ref="video"
+        crossorigin="anonymous"
         :autoplay="true"
         :controls="false"
         :disablepictureinpicture="true"
