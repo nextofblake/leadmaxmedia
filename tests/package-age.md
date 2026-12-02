@@ -1,0 +1,63 @@
+# Locked releases published before 2025
+
+Publication date of the **exact resolved version** (npm registry UTC), not the package's creation date. Checked all 214 distinct npm name/version pairs in yarn.lock, including optional platform packages; the Yarn built-in fsevents patch uses the same upstream version. The project workspace is not a registry package. No direct application, test, or build requirement predates 2025. These 57 transitive resolutions do. Age alone is not a vulnerability finding; do not override transitive versions just to change their dates.
+
+| Package | Version | Published |
+|---|---|---|
+| imurmurhash | 0.1.4 | 2013-08-24 |
+| boolbase | 1.0.0 | 2014-02-15 |
+| util-deprecate | 1.0.2 | 2015-10-07 |
+| natural-compare | 1.4.0 | 2016-07-22 |
+| is-extglob | 2.1.1 | 2016-12-11 |
+| json-stable-stringify-without-jsonify | 1.0.1 | 2016-12-15 |
+| fast-levenshtein | 2.0.6 | 2016-12-27 |
+| isexe | 2.0.0 | 2017-03-23 |
+| json-schema-traverse | 0.4.1 | 2018-06-10 |
+| path-exists | 4.0.0 | 2019-04-04 |
+| shebang-regex | 3.0.0 | 2019-04-27 |
+| esutils | 2.0.3 | 2019-07-31 |
+| shebang-command | 2.0.0 | 2019-09-06 |
+| which | 2.0.2 | 2019-11-18 |
+| path-key | 3.1.1 | 2019-11-22 |
+| fast-json-stable-stringify | 2.1.0 | 2019-12-14 |
+| prelude-ls | 1.2.1 | 2020-04-02 |
+| type-check | 0.4.0 | 2020-04-03 |
+| levn | 0.4.1 | 2020-04-04 |
+| escape-string-regexp | 4.0.0 | 2020-04-23 |
+| fast-deep-equal | 3.1.3 | 2020-06-08 |
+| locate-path | 6.0.0 | 2020-08-10 |
+| p-locate | 5.0.0 | 2020-08-10 |
+| find-up | 5.0.0 | 2020-08-11 |
+| esrecurse | 4.3.0 | 2020-08-31 |
+| yocto-queue | 0.1.0 | 2020-11-24 |
+| p-limit | 3.1.0 | 2020-11-25 |
+| estree-walker | 2.0.2 | 2020-12-08 |
+| ms | 2.1.3 | 2020-12-08 |
+| uri-js | 4.4.1 | 2021-01-10 |
+| env-paths | 2.2.1 | 2021-03-08 |
+| acorn-jsx | 5.3.2 | 2021-07-09 |
+| deep-is | 0.1.4 | 2021-09-04 |
+| glob-parent | 6.0.2 | 2021-09-29 |
+| is-glob | 4.0.3 | 2021-09-29 |
+| estraverse | 5.3.0 | 2021-10-25 |
+| nth-check | 2.1.1 | 2022-05-23 |
+| @humanwhocodes/module-importer | 1.0.1 | 2022-08-18 |
+| punycode | 2.3.0 | 2023-01-19 |
+| estree-walker | 3.0.3 | 2023-01-20 |
+| hookable | 5.5.3 | 2023-03-30 |
+| tslib | 2.6.0 | 2023-06-26 |
+| word-wrap | 1.2.5 | 2023-07-22 |
+| eslint-visitor-keys | 3.4.3 | 2023-08-11 |
+| fsevents | 2.3.3 | 2023-08-21 |
+| @types/json-schema | 7.0.15 | 2023-11-07 |
+| xml-name-validator | 5.0.0 | 2023-11-12 |
+| scule | 1.3.0 | 2024-02-06 |
+| chownr | 3.0.0 | 2024-04-06 |
+| yallist | 5.0.0 | 2024-04-09 |
+| @isaacs/fs-minipass | 4.0.1 | 2024-04-18 |
+| optionator | 0.9.4 | 2024-04-26 |
+| webpack-virtual-modules | 0.6.2 | 2024-06-04 |
+| ignore | 5.3.2 | 2024-08-12 |
+| @humanfs/types | 0.15.0 | 2024-09-09 |
+| confbox | 0.1.8 | 2024-10-06 |
+| picocolors | 1.1.1 | 2024-10-16 |

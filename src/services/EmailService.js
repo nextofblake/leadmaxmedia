@@ -2,7 +2,7 @@ import { reactive } from 'vue'
 import emailjs from '@emailjs/browser'
 
 // Initilize emailjs globally
-emailjs.init('esxuXK7wePn-g6T4_')
+emailjs.init({ publicKey: 'esxuXK7wePn-g6T4_' })
 const EmailService = reactive({
   calendlyMeetingUrl: 'https://calendly.com/leadmaxmedia/15min',
   googleFormUrl: 'https://forms.gle/XqWpT4wn9US76GFh9',
