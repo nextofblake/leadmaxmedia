@@ -1,10 +1,11 @@
 # Build App
-FROM node:16-alpine as app
+FROM node:26.14.0-alpine AS app
 WORKDIR /app
-COPY package*.json ./
-RUN npm install
+RUN npm install --global corepack@0.36.0 && corepack enable
+COPY package.json yarn.lock .yarnrc.yml ./
+RUN yarn install --immutable
 COPY . .
-RUN npm run build
+RUN yarn build
 
 # Expose App
 FROM nginx:latest
