@@ -9,6 +9,10 @@ const DevService = reactive({
     // Get the value of the "dev" query parameter
     this.enabled = url.searchParams.get("dev") ? true : false;
 
+    // force enable for now
+    this.enabled = true
+    console.log('DevService@boot:12', 'forced enable ')
+
     console.log('DevService@boot', 'enabled: ', this.enabled)
   },
 })
