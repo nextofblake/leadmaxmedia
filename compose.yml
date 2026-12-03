@@ -1,0 +1,17 @@
+# LeadMaxMedia - 
+name: leadmaxmedia
+
+# Resources - persistent volumes, and shared application network
+include:
+  - ./bootstrap/resources.yml
+
+#Services - runtime app/service containers
+services:
+  app:
+    extends:
+      file: ./bootstrap/services.yml
+      service: app
+  nginx:
+    extends:
+      file: ./bootstrap/services.yml
+      service: nginx

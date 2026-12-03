@@ -1,0 +1,9 @@
+node_modules/
+.yarn/
+.vite/
+dist/
+tests/
+playwright.config.mjs
+.env
+.env.*
+*.log

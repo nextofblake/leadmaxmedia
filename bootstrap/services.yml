@@ -1,0 +1,47 @@
+services:
+  app:
+    build:
+      context: ../services/app
+      dockerfile: Dockerfile
+    image: leadmaxmedia/app:latest
+    pull_policy: build
+    container_name: leadmaxmedia_app
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1/"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    env_file:
+      - path: ../services/app/.env
+        required: false
+    ports:
+      - "127.0.0.1:${LXM_HTTP_PORT:-8080}:80"
+    volumes:
+      - app-data:/var/www/html/storage
+    networks:
+      - lxm_network
+
+  nginx:
+    build:
+      context: ../services/nginx
+    image: leadmaxmedia/nginx:latest
+    env_file:
+      - path: ../services/nginx/.env
+        required: false
+    pull_policy: build
+    depends_on:
+      app:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/intro"]
+      interval: 15s
+      timeout: 3s
+      retries: 3
+      start_period: 5s
+    ports:
+      - "127.0.0.1:8088:8080"
+    networks:
+      - lxm_network

@@ -1,0 +1,9 @@
+volumes:
+  app-data:
+    name: lxm_app-data
+    driver: local
+
+
+networks:
+  lxm_network:
+    name: lxm_network
